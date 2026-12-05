@@ -1,0 +1,97 @@
+{
+  "_note": "Reference data compiled 4 Dec 2026 from public sources (news reports and station lists). Station names and order may contain errors and Line 3 shows 22 of its 23 stations. Verify against official Pune Metro / PMRDA sources before relying on it.",
+  "city": "Pune",
+  "lines": [
+    {
+      "id": "purple",
+      "name": "Purple Line (Line 1)",
+      "color": "#7B1FA2",
+      "operator": "Maha Metro",
+      "termini": ["PCMC", "Swargate"],
+      "stations": [
+        "PCMC",
+        "Sant Tukaram Nagar",
+        "Nashik Phata",
+        "Kasarwadi",
+        "Phugewadi",
+        "Dapodi",
+        "Bopodi",
+        "Khadki",
+        "Range Hills",
+        "Shivaji Nagar",
+        "Civil Court",
+        "Budhwar Peth (Kasba Peth)",
+        "Mandai (Mahatma Phule Mandai)",
+        "Swargate"
+      ]
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua Line (Line 2)",
+      "color": "#00ACC1",
+      "operator": "Maha Metro",
+      "termini": ["Vanaz", "Ramwadi"],
+      "stations": [
+        "Vanaz",
+        "Anand Nagar",
+        "Ideal Colony",
+        "Nal Stop",
+        "Garware College",
+        "Deccan Gymkhana",
+        "Chhatrapati Sambhaji Udyan",
+        "PMC Bhavan",
+        "Civil Court",
+        "Mangalwar Peth",
+        "Pune Railway Station",
+        "Ruby Hall Clinic",
+        "Bund Garden",
+        "Yerawada",
+        "Kalyani Nagar",
+        "Ramwadi"
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink Line (Line 3, Hinjewadi - Shivajinagar)",
+      "color": "#E91E63",
+      "operator": "Pune IT City Metro Rail Ltd (PMRDA)",
+      "termini": ["Megapolis Circle (Maan, Hinjewadi)", "Civil Court"],
+      "stations": [
+        "Megapolis Circle",
+        "Embassy Quadron Business Park",
+        "Doehler",
+        "Infosys Phase 2",
+        "Wipro Phase 2",
+        "Pal India",
+        "Shivaji Chowk Hinjewadi",
+        "Wakad Chowk",
+        "Balewadi Stadium",
+        "NICMAR",
+        "Ram Nagar",
+        "Laxmi Nagar",
+        "Balewadi Phata",
+        "Baner Gaon",
+        "Baner",
+        "Agriculture Research (Krishi Anusandhan)",
+        "Sakal Nagar",
+        "University",
+        "RBI",
+        "Agriculture College",
+        "Shivajinagar",
+        "Civil Court"
+      ]
+    }
+  ],
+  "interchanges": [
+    {
+      "station": "Civil Court (District Court)",
+      "lines": ["purple", "aqua", "pink"],
+      "note": "Main interchange of the network."
+    },
+    {
+      "station": "Shivajinagar / Shivaji Nagar",
+      "lines": ["purple", "pink"],
+      "note": "Pink Line Shivajinagar connects with Purple Line Shivaji Nagar; check on-site signage for the walking route."
+    }
+  ]
+}
