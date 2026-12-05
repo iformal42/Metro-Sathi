@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+backend/.env
+
+# Node
+frontend/node_modules/
+
+# OS
+.DS_Store
+
+# Note: Keep backend/static/ tracked or unignored so Cloud Run builds include the frontend.
